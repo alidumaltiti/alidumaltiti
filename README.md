@@ -17,6 +17,8 @@
 
 - 📄 Know about my experiences [https://alidumaltiti.github.io/alidumaltiti/](https://alidumaltiti.github.io/alidumaltiti/)
 
+- 📄 Visit my portfolio [https://cinematic-portfolio.alidumaltiti0.workers.dev/)
+
 - ⚡ Fun fact **I think I’m funny 😄 — and I love pairing code with community impact.**
 
 <h3 align="left">Connect with me:</h3>
